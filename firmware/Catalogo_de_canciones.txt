@@ -1,0 +1,75 @@
+Peerk Acid FM-1 0.1.5
+Preset / Memory
+
+N.º   Artista y tema  |  Pasos  |  Origen
+
+01 / Confusion - Blade Theme  |  16  |  303
+     Patrón inicial de Peerk
+02 / Phuture - Acid Tracks  |  8  |  303
+     Gearspace, versión de ocho pasos
+03 / Josh Wink - Higher State of Consciousness  |  16  |  303
+     germs.dev/acid
+04 / Daft Punk - Da Funk  |  16  |  303
+     germs.dev/acid
+05 / DJ Misjah & DJ Tim - Access  |  16  |  303
+     JonDent, patrón de Access
+06 / Fast Eddie - Acid Thunder  |  16  |  303
+     JonDent, versión con ligaduras
+07 / Hardfloor - Funalogue (excerpt)  |  12  |  303
+     JonDent, primer fragmento en tresillos
+08 / The Prodigy - Claustrophobic Sting  |  8  |  303
+     Midimonster, ocho pasos
+09 / Josh Wink - Are You There?  |  10  |  303
+     Midimonster, diez pasos
+10 / Fatboy Slim - Everybody Needs a 303  |  16  |  303
+     https://www.midimonster.de/wsb/pages/music/famous-tb-303-patterns.php p.1
+11 / Cut & Paste - Forget It  |  32  |  303
+     https://www.midimonster.de/wsb/pages/music/famous-tb-303-patterns.php p.4
+12 / Aldo Bender - Acid Enlightenment  |  32  |  303
+     https://www.midimonster.de/wsb/pages/music/famous-tb-303-patterns.php p.2, autor corregido en la página
+13 / Public Energy - Three O Three  |  32  |  303 aprox.
+     https://www.midimonster.de/wsb/pages/music/famous-tb-303-patterns.php p.5. El transcriptor indica que esta versión es aproximada.
+14 / Edge of Motion - Set Up 707  |  16  |  303
+     JonDent, hoja Set Up 707, parte I
+15 / Emmanuel Top - Acid Phase  |  16  |  303
+     Bahadırhan Koçer, Dub Techno, p.108, fig.6.20-21. Énfasis representado mediante acento.
+16 / The KLF - What Time Is Love?  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / What_Time_Is_Love_LP-mix_.mid, pista 6, canal 6, compás 4.
+17 / Faithless - Insomnia (Donatis mix)  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Insomnia_D_Donatis_mix_.mid, pista 1, canal 1, compás 76.
+18 / Donna Summer - I Feel Love  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / I_Feel_Love.mid, pista 4, canal 1, compás 3. Las pistas 4 y 5 se combinan en mono.
+19 / Aaliyah - Try Again  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Try_Again.mid, pista 7, canal 4, compás 11.
+20 / 808 State - Pacific 202  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Pacific_202.mid, pista 2, canal 2, compás 103.
+21 / The Prodigy - One Love  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / One_Love.mid, pista 0, canal 6, compás 12.
+22 / The Prodigy - No Good (Start the Dance)  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / No_Good_Start_the_Dance_.mid, pista 1, canal 8, compás 22.
+23 / New Order - Blue Monday  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Blue_Monday.mid, pista 12, canal 3, compás 18.
+24 / The Shamen - Boss Drum  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Boss_Drum.mid, pista 1, canal 2, compás 8.
+25 / The Shamen - Ebeneezer Goode  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Ebeneezer_Goode.mid, pista 1, canal 2, compás 8.
+26 / Inner City - Good Life  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Good_Life.mid, pista 2, canal 2, compás 14.
+27 / Technotronic - Pump Up the Jam  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Pump_Up_the_Jam.mid, pista 2, canal 2, compás 28.
+28 / Faithless - God Is a DJ  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / God_Is_A_DJ.mid, pista 3, canal 3, compás 14.
+29 / Darude - Sandstorm  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Sandstorm.mid, pista 11, canal 8, compás 12.
+30 / 2 Unlimited - Twilight Zone  |  16  |  Adapt. MIDI
+     Lakh MIDI Dataset (Clean) / Twilight_Zone.mid, pista 4, canal 4, compás 7.
+31 / Michael Jackson - Wanna Be Startin' Somethin'  |  16  |  Adapt. 303
+     tb303.com, patrón público 39 de Snod
+
+Las entradas 303 son transcripciones de la frase indicada. Los potenciómetros ofrecen un punto de partida para el motor Acid. El tempo es el de la sesión. Las adaptaciones MIDI utilizan un compás de la pista indicada, cuantizado en semicorcheas. Los acentos se deducen de la velocidad y los slides, de los solapamientos.
+
+Lakh MIDI Dataset, Colin Raffel: https://colinraffel.com/projects/lmd/
+Archivos Clean: https://github.com/imsparsh/Lakh-MIDI-Dataset-Clean
+JonDent: https://djjondent.blogspot.com/2020/04/famous-303-bassline-patterns-page-1.html
+Germs: https://germs.dev/acid/
+Midimonster: https://www.midimonster.de/wsb/pages/music/famous-tb-303-patterns.php

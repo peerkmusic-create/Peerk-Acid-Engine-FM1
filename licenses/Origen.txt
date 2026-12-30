@@ -1,0 +1,4 @@
+Peerk Acid FM-1 0.1.0
+Derivado de FMini-1 v2.6.7 de Ruppert y Felucca de Leo Kuroshita / Hügelton Instruments.
+Firmware y modificaciones del firmware bajo GPL-3.0-only. El actualizador Python conserva los avisos de su fuente. Los componentes de terceros mantienen sus respectivas licencias. Para el editor derivado de Peerk Acid Engine y JUCE se conserva AGPL-3.0. La fuente Barlow Condensed conserva SIL OFL.
+Las condiciones y atribuciones se incluyen en Firmware/LICENSING.md, Firmware/LICENSES, Editor y Windows/pack/app/licenses.
